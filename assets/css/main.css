@@ -121,6 +121,12 @@ nav ul {
     gap: 2rem;
 }
 
+.projects__item a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
 
 .footer__layout {
     display: flex;
